@@ -26,7 +26,7 @@
 
 I'm a Flutter developer who obsesses over clean architecture, real-world performance, and shipping things that actually work.
 
-- 📱 &nbsp;Published **3 live apps** (iOS + Android) — consumer, business, and staff-side
+- 📱 &nbsp;Published **5 live apps** (iOS + Android) — consumer, business, and staff-side
 - ⚡ &nbsp;Reduced **Google Maps API costs by 30%** via geofencing & on-demand location logic
 - 🔋 &nbsp;Improved **background tracking efficiency by 40%** using Flutter Platform Channels
 - 💬 &nbsp;Built real-time chat with **sub-150ms** FCM delivery
