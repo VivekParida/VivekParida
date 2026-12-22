@@ -2,7 +2,7 @@
 
 <h1>Hey, I'm Vivek Parida 👋</h1>
 
-<h3>Senior Flutter Developer &nbsp;·&nbsp; Mobile Architect &nbsp;·&nbsp; Builder</h3>
+<h3>Senior App Developer &nbsp;·&nbsp; Mobile Architect &nbsp;·&nbsp; Builder</h3>
 
 <p>
   <a href="https://linkedin.com/in/vivek-parida">
@@ -19,7 +19,7 @@
   </a>
 </p>
 
-<i>3+ years building production-grade Flutter apps from 0 to launch — shipped on App Store & Play Store</i>
+<i>3.5+ years building production-grade applications from 0 to launch — shipped on App Store & Play Store</i>
 
 </div>
 
@@ -27,13 +27,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a Flutter developer who obsesses over clean architecture, real-world performance, and shipping things that actually work.
+I'm a Mobile App developer who obsesses over clean architecture, real-world performance, and shipping things that actually work.
 
-- 📱 &nbsp;Published **5 live apps** (iOS + Android) — consumer, business, and staff-side
+- 📱 &nbsp;Published **7 live apps** (iOS + Android) — consumer, business, and staff-side
 - ⚡ &nbsp;Reduced **Google Maps API costs by 30%** via geofencing & on-demand location logic
 - 🔋 &nbsp;Improved **background tracking efficiency by 40%** using Flutter Platform Channels
 - 💬 &nbsp;Built real-time chat with **sub-150ms** FCM delivery
-- 🌍 &nbsp;Shipped apps across **EN/AR** multilingual markets with 99.9% crash-free sessions
+- 🌍 &nbsp;Shipped apps across multilingual markets with 99.9% crash-free sessions
 - 🛠️ &nbsp;Most of my work lives in **private repositories** — see the live products and projects below
 
 ---
